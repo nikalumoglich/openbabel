@@ -62,13 +62,13 @@ namespace OpenBabel
     //! Mark the start of "stopwatch" timing
     void  Start()
     {
-      start= clock();
+      start= 0;
     }
     //! \return The time since calling OBStopwatch::Start() in seconds.
     double Lap()
     {
-      stop= clock();
-      return((stop - start) / (double) CLOCKS_PER_SEC);
+      stop= 0;
+      return((stop - start) / (double) 1);
     }
 #else
     //! Mark the start of "stopwatch" timing
